@@ -14,5 +14,5 @@ Topics will include: Introduction to diffusion MRI, basic diffusion weighted and
 
 Topics will include: Introduction to MR spectroscopy, spectroscopic data analysis and metabolite fitting
 
-## Functional MRI (August 27, 2025)
+## [Functional MRI (August 27, 2025)](https://github.com/Sunnybrook-Physical-Sciences-Platform/summer_school_2025/wiki/Functional-MRI)
 Topics will include: Introduction to functional MRI, basic fMRI preprocessing, introduction to task and resting state analysis
