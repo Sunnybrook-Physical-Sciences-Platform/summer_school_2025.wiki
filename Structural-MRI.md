@@ -10,7 +10,7 @@ Examine **raw** structural MRI files
 
 Data are collected from a MP-RAGE sequence on a 3T MRI scanner (Prisma, Siemens).
 
-## Topic 1: file format, image examination, coordinate systems, file conversion<
+## Topic 1: file format, image examination, coordinate systems, file conversion
 
 <details> <summary>Topic 1</summary>
 
@@ -25,8 +25,9 @@ Data are collected from a MP-RAGE sequence on a 3T MRI scanner (Prisma, Siemens)
 </details>
 
 ## Topic 2: Brain model reconstruction
-
+<details> <summary>Topic 2</summary>
 FreeSurfer reconstruction
+
 
 ### 2.0 Setup
 ```
@@ -44,8 +45,11 @@ mri_convert
 ```
 recon-all -subjid xxxx -all
 ```
+</details>
 
 ## Topic 3: Examination of cortical labels and segmentation
+
+<details> <summary>Topic 3</summary>
 
 ### 3.1 Reconstructed volumes
 ```
@@ -77,6 +81,6 @@ examine the cortical thickness
 The `fsaverage` brain (and MNI coordinate system)
 ```
 ```
-
+</details>
 
 
