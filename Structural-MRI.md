@@ -24,15 +24,21 @@ Data are collected from a MP-RAGE sequence on a 3T MRI scanner (Prisma, Siemens)
 
 </details>
 
-## Topic 2: Brain model reconstruction
+## Topic 2: Brain model reconstruction by FreeSurfer
 <details> <summary>Topic 2</summary>
 FreeSurfer reconstruction
 
 
 ### 2.0 Setup
+- Understand the folder structure of FreeSurfer
+
+
+- Environment setup
+
 ```
 setenv SUBJECTS_DIR 
 ```
+
 
 ### 2.1 Dicom to mgz file conversion
 
@@ -40,7 +46,7 @@ setenv SUBJECTS_DIR
 mri_convert 
 ```
 
-### 2.2 Reconsruction
+### 2.2 Reconstruction
 
 ```
 recon-all -subjid xxxx -all
