@@ -1,6 +1,6 @@
 # Structural MRI
 
-Examine **raw** structural MRI files
+Process and examine **raw** structural MRI files.
 
 ## Tools
 
