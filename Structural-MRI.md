@@ -10,7 +10,9 @@ Examine **raw** structural MRI files
 
 Data are collected from a MP-RAGE sequence on a 3T MRI scanner (Prisma, Siemens).
 
-<details> <summary> ## Topic 1: file format, image examination, coordinate systems, file conversion</summary>
+## Topic 1: file format, image examination, coordinate systems, file conversion<
+
+<details> <summary>Topic 1/summary>
 
 ### Dicom files
 
