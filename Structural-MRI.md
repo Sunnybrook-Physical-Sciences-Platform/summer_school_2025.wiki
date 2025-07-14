@@ -12,7 +12,13 @@ Data are collected from a MP-RAGE sequence on a 3T MRI scanner (Prisma, Siemens)
 
 ## Topic 1: file format, image examination, coordinate systems, file conversion
 
-Dicom files are the most likely files when you get your data off an MRI scanner. Here is a lis
+### Dicom files
+
+### View Dicom files with freeview
+
+### Radiological vs. neurological convention, scanner coordinate system
+
+### Convert images to Nifti (.nii) format
 
 ## Topic 2: Brain model reconstruction
 
@@ -61,5 +67,12 @@ examine the cortical thickness
 
 ```
 ```
+
+### 3.5 Template
+
+The `fsaverage` brain (and MNI coordinate system)
+```
+```
+
 
 
