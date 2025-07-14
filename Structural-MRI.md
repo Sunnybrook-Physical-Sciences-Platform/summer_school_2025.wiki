@@ -1,8 +1,14 @@
 # Structural MRI
 
+Examine **raw** structural MRI files
+
 ## Tools
 
+[FreeSurfer](https://surfer.nmr.mgh.harvard.edu): various binaries and `freeview` to examine data
+
 ## Data
+
+Data are collected from a MP-RAGE sequence on a 3T MRI scanner (Prisma, Siemens).
 
 ## Topic 1: file format, image examination, coordinate systems, file conversion
 
