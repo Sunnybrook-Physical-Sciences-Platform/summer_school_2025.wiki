@@ -12,7 +12,7 @@ Data are collected from a MP-RAGE sequence on a 3T MRI scanner (Prisma, Siemens)
 
 ## Topic 1: file format, image examination, coordinate systems, file conversion<
 
-<details> <summary>Topic 1/summary>
+<details> <summary>Topic 1</summary>
 
 ### Dicom files
 
