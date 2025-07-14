@@ -23,6 +23,7 @@ Data are collected from a MP-RAGE sequence on a 3T MRI scanner (Prisma, Siemens)
 ### Convert images to Nifti (.nii) format
 
 </details>
+
 ## Topic 2: Brain model reconstruction
 
 FreeSurfer reconstruction
