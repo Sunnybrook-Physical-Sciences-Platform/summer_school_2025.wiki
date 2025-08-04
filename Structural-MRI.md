@@ -59,8 +59,14 @@ recon-all -subjid xxxx -all
 
 ### 2.1: Brain Extraction
 
+Data is located in: tutorial2_data/exercise1_BRAIN-EXTRACT
+
+2.1.1 - Brain extraction using GUI
+
+2.1.2 - Brain extraction using command line. Changing output name and outputting: brain mask; skull estimate image; and image with brain estimate outline.
 
 ### 2.2: Tissue Segmentation and Getting Volume Estimates
+
 
 ### 2.3: Bias Fields and Segmentation at 7T
 
