@@ -4,7 +4,7 @@ Process and examine **raw** structural MRI files.
 
 ## Tools
 
-[FreeSurfer](https://surfer.nmr.mgh.harvard.edu): various binaries and `freeview` to examine data
+[FSL](https://fsl.fmrib.ox.ac.uk/fsl/docs/#/)
 
 ## Data
 
