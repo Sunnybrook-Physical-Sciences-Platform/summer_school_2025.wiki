@@ -4,11 +4,11 @@ Process and examine **raw** structural MRI files.
 
 ## Tools
 
-[FSL](https://fsl.fmrib.ox.ac.uk/fsl/docs/#/)
+[FSL](https://fsl.fmrib.ox.ac.uk/fsl/docs/#/): An open-source toolkit which has tools to process and analyze fMRI, MRI, and diffusion brain imaging data.
 
 ## Data
 
-Data are collected from a MP-RAGE sequence on a 3T MRI scanner (Prisma, Siemens).
+Data for the tutorial was gathered from ____ and FSL.
 
 ## Topic 1: file format, image examination, coordinate systems, file conversion
 
@@ -53,40 +53,19 @@ recon-all -subjid xxxx -all
 ```
 </details>
 
-## Topic 3: Examination of cortical labels and segmentation
+## Tutorial 2: Segmentation and Tissue Volumes
 
-<details> <summary>Topic 3</summary>
+<details> <summary>Tutorial 2</summary>
 
-### 3.1 Reconstructed volumes
-```
+### 2.1: Brain Extraction
 
-ls $SUBJECT/mri
 
-```
+### 2.2: Tissue Segmentation and Getting Volume Estimates
 
-### 3.2 Reconstructed surfaces
-```
-ls $SUBJECT/surf
-```
-### 3.3 Reconstructed labels and segmentation
+### 2.3: Bias Fields and Segmentation at 7T
 
-label, annotation, and aseg.
+### 2.4: Subcortical Segmentation and Subcortical Volume Estimates
 
-```
-```
-
-### 3.4 Overlay 
-
-examine the cortical thickness
-
-```
-```
-
-### 3.5 Template
-
-The `fsaverage` brain (and MNI coordinate system)
-```
-```
 </details>
 
 
