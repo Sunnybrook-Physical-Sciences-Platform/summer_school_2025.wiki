@@ -19,7 +19,7 @@ Data for the tutorial was gathered from ____ and FSL.
 
 </details>
 
-## Topic 2: 
+## Topic 2: Structural Imaging - Acquisition and Applications
 <details> <summary>Topic 2</summary>
 
 
