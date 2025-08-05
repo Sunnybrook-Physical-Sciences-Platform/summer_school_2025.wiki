@@ -16,41 +16,22 @@ Data for the tutorial was gathered from ____ and FSL.
 
 ### Dicom files
 
-### View Dicom files with freeview
-
-### Radiological vs. neurological convention, scanner coordinate system
-
-### Convert images to Nifti (.nii) format
 
 </details>
 
-## Topic 2: Brain model reconstruction by FreeSurfer
+## Topic 2: 
 <details> <summary>Topic 2</summary>
-FreeSurfer reconstruction
+
 
 
 ### 2.0 Setup
-- Understand the folder structure of FreeSurfer
 
 
-- Environment setup
-
-```
-setenv SUBJECTS_DIR 
-```
 
 
-### 2.1 Dicom to mgz file conversion
 
-```
-mri_convert 
-```
 
-### 2.2 Reconstruction
 
-```
-recon-all -subjid xxxx -all
-```
 </details>
 
 ## Tutorial 2: Segmentation and Tissue Volumes
