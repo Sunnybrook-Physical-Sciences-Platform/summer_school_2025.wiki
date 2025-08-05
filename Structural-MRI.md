@@ -2,6 +2,8 @@
 
 Process and examine **raw** structural MRI files.
 
+Lecture 2: Structural Imaging - Acquisition and Applications
+
 ## Tools
 
 [FSL](https://fsl.fmrib.ox.ac.uk/fsl/docs/#/): An open-source toolkit which has tools to process and analyze fMRI, MRI, and diffusion brain imaging data.
@@ -19,7 +21,7 @@ Data for the tutorial was gathered from ____ and FSL.
 
 </details>
 
-## Topic 2: Structural Imaging - Acquisition and Applications
+## Topic 2: 
 <details> <summary>Topic 2</summary>
 
 
