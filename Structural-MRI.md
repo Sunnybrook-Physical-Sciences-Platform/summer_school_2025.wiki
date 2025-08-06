@@ -11,7 +11,7 @@ Lecture 2: Structural Imaging - Acquisition and Applications
 
 ## Data
 
-Data for the tutorial demos and exercises can be downloaded from [here](https://zenodo.org/records/16755883).
+Data for the tutorial demos and exercises can be downloaded from [here](https://zenodo.org/records/16755883). The data from tutorial 2 was gathered from [FSL course data](https://open.win.ox.ac.uk/pages/fslcourse/website/downloads.html)
 
 ## Topic 1: file format, image examination, coordinate systems, file conversion
 
