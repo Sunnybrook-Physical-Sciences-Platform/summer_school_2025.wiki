@@ -7,6 +7,7 @@ Lecture 2: Structural Imaging - Acquisition and Applications
 ## Tools
 
 [FSL](https://fsl.fmrib.ox.ac.uk/fsl/docs/#/): An open-source toolkit which has tools to process and analyze fMRI, MRI, and diffusion brain imaging data.
+
 [MRIcoGL](https://www.nitrc.org/projects/mricrogl): Lightweight MR image viewer
 
 ## Data
